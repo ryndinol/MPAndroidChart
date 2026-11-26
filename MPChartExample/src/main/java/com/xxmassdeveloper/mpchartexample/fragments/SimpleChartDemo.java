@@ -1,7 +1,7 @@
 
 package com.xxmassdeveloper.mpchartexample.fragments;
 
-import android.app.AlertDialog;
+import androidx.appcompat.app.AlertDialog;
 import android.content.DialogInterface;
 import android.content.DialogInterface.OnClickListener;
 import android.content.Intent;
